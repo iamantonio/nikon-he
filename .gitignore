@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.npy
+*.png
+# Raw photos and converter output carry personal EXIF data (owner, serial numbers).
+samples/
+ref/
+*.NEF
+*.dng

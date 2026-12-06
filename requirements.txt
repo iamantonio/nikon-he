@@ -1,0 +1,2 @@
+numpy
+rawpy  # only for score.py with a .dng reference
